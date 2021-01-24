@@ -3,12 +3,12 @@
 This page describes how to use BattMon 2.0 menu and submenus.
 
 ## Menus and submenus
-Level 0                     | Level 1                   | Level 2                   | Level 3                   | Level 4                   | Level 5                   |
-| ------------------------- | ------------------------- | ------------------------- | ------------------------- | ------------------------- | ------------------------- |
+Level 0                     | Level 1                   | Level 2                   | Level 3                   | Level 4                   |
+| ------------------------- | ------------------------- | ------------------------- | ------------------------- | ------------------------- |
 ![](/lpollier/battmon/blob/master/wiki/0_Start.png) |
 | ├── | ![](/lpollier/battmon/blob/master/wiki/1_Setup.png) |
 | │ | ├── | ![](/lpollier/battmon/blob/master/wiki/1_1_Test_SMBus.png) | ![](/lpollier/battmon/blob/master/wiki/1_1_Address_found.png) |
-| │ | ├── | ![](/lpollier/battmon/blob/master/wiki/1_2_Scan_SMBus.png) | ![](/lpollier/battmon/blob/master/wiki/1_2_Address_found.png) | ![](/lpollier/battmon/blob/master/wiki/1_2_Select.png) | ![](/lpollier/battmon/blob/master/wiki/1_2_Using.png) |
+| │ | ├── | ![](/lpollier/battmon/blob/master/wiki/1_2_Scan_SMBus.png) | ![](/lpollier/battmon/blob/master/wiki/1_2_Address_found.png) | ![](/lpollier/battmon/blob/master/wiki/1_2_Select.png) |
 | │ | ├── | ![](/lpollier/battmon/blob/master/wiki/1_3_Enter_address_1.png) | ![](/lpollier/battmon/blob/master/wiki/1_3_Enter_address_2.png) | ![](/lpollier/battmon/blob/master/wiki/1_3_Enter_address_3.png) |
 | │ | ├── | ![](/lpollier/battmon/blob/master/wiki/1_4_Set_command.png) | ![](/lpollier/battmon/blob/master/wiki/1_4_bq2040.png) |
 | │ | ├── | ![](/lpollier/battmon/blob/master/wiki/1_5_Main_menu.png) |
