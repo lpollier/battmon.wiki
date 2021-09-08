@@ -2,7 +2,7 @@
 
 This page describes how to use BattMon 2.0 menu and submenus.
 
-## Menus and submenus
+## Menu tree
 Level 0                     | Level 1                   | Level 2                   | Level 3                   | Level 4                   |
 | ------------------------- | ------------------------- | ------------------------- | ------------------------- | ------------------------- |
 ![](/lpollier/battmon/blob/master/wiki/0_Start.png) |
