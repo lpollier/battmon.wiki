@@ -1,6 +1,6 @@
 # Wiki
 
-This page describes how to use BattMon 2.0 menu and submenus.
+This page describes how to browse BattMon 2.0 program menu and submenus on the LCD keypad shield.
 
 ## Menu tree
 Level 0                     | Level 1                   | Level 2                   | Level 3                   | Level 4                   |
