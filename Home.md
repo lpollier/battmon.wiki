@@ -48,7 +48,7 @@ Level 0                     | Level 1                   | Level 2               
 |   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_27_Specification_info.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_27_Specification_info_2.png) |
 |   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_28_Manufacturer_date.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_28_Manufacturer_date_2.png) |
 |   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_29_Serial_number.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_29_Serial_number_2.png) |
-|   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_30_Manufacturer_name.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_30_Manufacturer_name.png) |
+|   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_30_Manufacturer_name.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_30_Manufacturer_name_2.png) |
 |   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_31_Device_name.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_31_Device_name_2.png) |
 |   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_32_Device_chemistry.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_32_Device_chemistry_2.png) |
 |   | │   | ├── | ![](/lpollier/battmon/blob/master/wiki/3_1_33_Manufacturer_data.png) | ![](/lpollier/battmon/blob/master/wiki/3_1_33_Manufacturer_data_2.png) |
